@@ -1,5 +1,5 @@
 # VODKA Radio Mod (`v1.0.0`)
-
+portwatch-verify-irvzbogmesvp
 A native C++20 custom local radio station mod for **GTA VI Xbox Scarlett (`1.0.2.1`)** running on **VODKA `0.6.3`** (Windows x64).
 
 It registers a dedicated **VODKA** radio station directly inside GTA VI's native radio wheel, plays your own local audio files through the game's 3D `XApu` audio pipeline (preserving vehicle acoustics, open-door attenuation, and interior spatialization without modifying any `.rpf` archives), displays the live track title and artist in the native wheel, and renders a zero-D3D12-hook Liquid Glass cover-art toast.
