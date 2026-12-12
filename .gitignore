@@ -1,0 +1,27 @@
+# Build & release artifacts
+build/
+release/
+*.dll
+*.exe
+*.obj
+*.a
+*.pdb
+
+# Local logs, dumps & dev scratch
+*.log
+*.dmp
+logs/
+test-data/
+gemini-task.json
+design.md
+Test-Radio-In-Vodka.cmd
+hud-preview-*.png
+
+# User local audio files (never commit copyrighted media)
+*.mp3
+*.flac
+*.ogg
+*.opus
+*.wav
+*.m4a
+*.aac
